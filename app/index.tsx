@@ -9,7 +9,7 @@ export default function Index() {
         alignItems: "center",
       }}
     >
-      <Text>Joshua Canillo BSIT 3B</Text>
+      <Text>Joshua Canillo BSIT                             3B</Text>
       <Text>Mobile App Development</Text>
     </View>
   );
